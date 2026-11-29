@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-09-20T08:57:56.832Z",
+ "generatedAt": "2026-11-29T14:26:30.046Z",
  "source": "UN Comtrade (public preview API)",
  "weighting_basis": "export_value_usd",
  "year_range": "2014-2023",
@@ -120,7 +120,7 @@
    ],
    "years_count": 10,
    "latest_year": 2023,
-   "latest_total_export_usd": 18350163618,
+   "latest_total_export_usd": 18356186058,
    "tonnage_coverage_pct": 0,
    "concentration": {
     "top1_pct": 37.99,
@@ -2941,91 +2941,85 @@
    "code": "RWAEX",
    "country": "Rwanda",
    "iso3": "RWA",
-   "detail_level": "detailed_prototype_ready",
+   "detail_level": "starter_profile",
    "weighting_basis": "export_value_usd",
    "weighting_note": "Trailing average of annual export-value shares (HS2). Tonnage weighting is not computable: UN Comtrade net weight is unreported for these reporters.",
    "source": "UN Comtrade (public preview API)",
    "years_covered": [
-    2014,
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
     2021,
-    2022
+    2022,
+    2023
    ],
-   "years_count": 9,
-   "latest_year": 2022,
-   "latest_total_export_usd": 2019269802,
+   "years_count": 3,
+   "latest_year": 2023,
+   "latest_total_export_usd": 2317423713,
    "tonnage_coverage_pct": 0,
    "concentration": {
-    "top1_pct": 19.79,
-    "top5_pct": 67.13,
-    "hhi": 1087,
+    "top1_pct": 29.71,
+    "top5_pct": 62.14,
+    "hhi": 1232,
     "classification": "diversifie"
    },
    "constituents": [
     {
      "hs2": "71",
      "name": "Precious Stones and Metals",
-     "weight": 24.97,
-     "export_share": 19.79
+     "weight": 38.9,
+     "export_share": 29.71
     },
     {
      "hs2": "09",
      "name": "Coffee, Tea and Spices",
-     "weight": 20.45,
-     "export_share": 16.2
+     "weight": 13.66,
+     "export_share": 10.44
     },
     {
      "hs2": "26",
      "name": "Metal Ores, Slag and Ash",
-     "weight": 18.35,
-     "export_share": 14.54
+     "weight": 13.06,
+     "export_share": 9.98
     },
     {
      "hs2": "27",
      "name": "Mineral Fuels, Oil and Gas",
-     "weight": 15.85,
-     "export_share": 12.56
+     "weight": 10.17,
+     "export_share": 7.77
     },
     {
      "hs2": "11",
      "name": "Milling Products",
-     "weight": 5.11,
-     "export_share": 4.05
+     "weight": 5.56,
+     "export_share": 4.24
     },
     {
      "hs2": "15",
      "name": "Animal and Vegetable Fats",
-     "weight": 4.26,
-     "export_share": 3.37
+     "weight": 4.5,
+     "export_share": 3.44
+    },
+    {
+     "hs2": "19",
+     "name": "Cereal Preparations",
+     "weight": 4.38,
+     "export_share": 3.34
     },
     {
      "hs2": "10",
      "name": "Cereals",
      "weight": 3.85,
-     "export_share": 3.05
+     "export_share": 2.94
+    },
+    {
+     "hs2": "17",
+     "name": "Sugar and Confectionery",
+     "weight": 2.98,
+     "export_share": 2.27
     },
     {
      "hs2": "25",
      "name": "Salt, Stone, Cement and Plaster",
-     "weight": 3.47,
-     "export_share": 2.75
-    },
-    {
-     "hs2": "19",
-     "name": "Cereal Preparations",
-     "weight": 1.88,
-     "export_share": 1.49
-    },
-    {
-     "hs2": "23",
-     "name": "Animal Feed and Residues",
-     "weight": 1.82,
-     "export_share": 1.44
+     "weight": 2.94,
+     "export_share": 2.25
     }
    ]
   },
@@ -4065,83 +4059,78 @@
     2015,
     2016,
     2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023
+    2018
    ],
-   "years_count": 10,
-   "latest_year": 2023,
-   "latest_total_export_usd": 548099877,
+   "years_count": 5,
+   "latest_year": 2018,
+   "latest_total_export_usd": 849885248,
    "tonnage_coverage_pct": 0,
    "concentration": {
-    "top1_pct": 39.01,
-    "top5_pct": 92.34,
-    "hhi": 2580,
+    "top1_pct": 39.9,
+    "top5_pct": 92.12,
+    "hhi": 2677,
     "classification": "tres_concentre"
    },
    "constituents": [
     {
      "hs2": "16",
      "name": "Prepared Meat and Fish",
-     "weight": 39.8,
-     "export_share": 39.01
-    },
-    {
-     "hs2": "27",
-     "name": "Mineral Fuels, Oil and Gas",
-     "weight": 24.12,
-     "export_share": 23.64
+     "weight": 40.37,
+     "export_share": 39.9
     },
     {
      "hs2": "89",
      "name": "Ships and Boats",
-     "weight": 21.44,
-     "export_share": 21.01
+     "weight": 23.37,
+     "export_share": 23.09
+    },
+    {
+     "hs2": "27",
+     "name": "Mineral Fuels, Oil and Gas",
+     "weight": 23.1,
+     "export_share": 22.83
     },
     {
      "hs2": "03",
      "name": "Fish and Seafood",
-     "weight": 6.99,
-     "export_share": 6.85
-    },
-    {
-     "hs2": "23",
-     "name": "Animal Feed and Residues",
-     "weight": 1.86,
-     "export_share": 1.82
-    },
-    {
-     "hs2": "88",
-     "name": "Aircraft",
-     "weight": 1.63,
-     "export_share": 1.6
+     "weight": 3.64,
+     "export_share": 3.6
     },
     {
      "hs2": "99",
      "name": "HS 99 — Other Goods",
-     "weight": 1.55,
-     "export_share": 1.52
+     "weight": 2.74,
+     "export_share": 2.71
+    },
+    {
+     "hs2": "88",
+     "name": "Aircraft",
+     "weight": 2.12,
+     "export_share": 2.09
+    },
+    {
+     "hs2": "23",
+     "name": "Animal Feed and Residues",
+     "weight": 1.83,
+     "export_share": 1.81
     },
     {
      "hs2": "24",
      "name": "Tobacco",
-     "weight": 1.12,
-     "export_share": 1.1
-    },
-    {
-     "hs2": "72",
-     "name": "Iron and Steel",
-     "weight": 0.79,
-     "export_share": 0.77
+     "weight": 1.56,
+     "export_share": 1.54
     },
     {
      "hs2": "15",
      "name": "Animal and Vegetable Fats",
-     "weight": 0.71,
-     "export_share": 0.7
+     "weight": 0.85,
+     "export_share": 0.84
+    },
+    {
+     "hs2": "90",
+     "name": "Optical and Medical Instruments",
+     "weight": 0.44,
+     "export_share": 0.43
     }
    ]
   },
