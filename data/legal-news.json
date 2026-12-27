@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T11:51:03.793Z",
+ "generatedAt": "2026-12-27T11:58:02.333Z",
  "source": "Google News RSS (legislative & regulatory query per country)",
  "classifier": "lexicon_v1",
  "adjustment_range": [
@@ -28,10 +28,10 @@
    "corroborated": false,
    "evidence": [
     {
-     "title": "The Central Bank Of Nigeria Introduces A Three-Tier Categorisation Framework For Foreign Exchange Authored Dealers - Legal 500",
-     "source": "Legal 500",
-     "date": "2026-12-23",
-     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNkFtRFBZVGlpLUIzQ3p5d3FqV05RM1VNTkpyT1JRLWhCT1MyVVlZRkRpWFRpbGJ0QktNeW04cjN5ODVPNzZlWURjOTJYelFzUVJCeEtkLWZ5WUtqanNwOF9NSTdBcHF6Wm1ZVkJtRnhscW4yanlfSG5qdGwxU2t6cW0ybWVfNHNBTmphdHpJbU9RY0g5dElkbmloMGlyOXpNWS1VZnhzTk1HYXdES0hHWkdOQmlRUnZ1SkhPWERUSkhJTFdaQ0paSHBESDJ1eVkyc05wNFh2bGN1d1VUVWlOWkNFN1BualRLUVJqRkFDeF9yY0JTemgxejVPdDYxNUhXUjI5VkFfNUMzSXQ1?oc=5",
+     "title": "ICYMI: How to recover money sent to a wrong account without visiting a bank - Punch Newspapers",
+     "source": "Punch Newspapers",
+     "date": "2026-12-26",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNc3JNaGUtUmp0ODJCLWhVRHUyeE5CV09DNFE4V2l2eWxDRDVpQ21CdlZrQy1DRUhTa3VpMFJFeWlhSmRfX0drTU9nWG1WYzNZV3lJaV9jMlhJZXdERF93dnRQaE1nTkZXR0N2WE9mVUJSOTFORld6SXBrYmx2Tk5vTjZ3NjFBUHhuTEZuWlZsaWI5SXM?oc=5",
      "polarity": "negative",
      "weight": -1.2,
      "matched": [
@@ -39,7 +39,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:39.032Z"
+   "fetchedAt": "2026-12-27T11:56:36.579Z"
   },
   "GH": {
    "code": "GH",
@@ -47,12 +47,12 @@
    "language": "en",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 9,
-   "items_before_dedup": 33,
+   "items_scored": 7,
+   "items_before_dedup": 22,
    "items_skipped_foreign_actor": 0,
-   "positives": 1,
-   "negatives": 8,
-   "net_signal": -8.25,
+   "positives": 0,
+   "negatives": 7,
+   "net_signal": -8.52,
    "legalAdj": -2,
    "corroborated": true,
    "evidence": [
@@ -68,10 +68,10 @@
      ]
     },
     {
-     "title": "UN rights chief urges Ghana to reject “harsh anti-LGBTQ” bill - Jurist.org",
-     "source": "Jurist.org",
-     "date": "2026-12-18",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa2lVc0lTX25fVlRKOVdGVm5sTWU5RFhHMXlralZ4MURmY0k1MkJsUDlnTnIyTXVtS09kVzdsd3M3OE1LRThVLVRNZUJsaXBPYV83WS1aazh5NEpPeHNmNUtDdFlmV1dWeUVEYlJWMDJKb1V6cVJwNlMtSWNqdFp3UmVQaUJxZ0tVZ3ZNd3BjQno0TndoX0pPWjhnVV8?oc=5",
+     "title": "Ghana anti-LGBT bill: MPs pass controversial legislation for third time - BBC",
+     "source": "BBC",
+     "date": "2026-12-15",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wY2twazRQLUtSbEhxaDYwRUstaVFHV0kzTFc3S3YxVWZfWElmeEk0Z0JyVGNXRVdZd0tvV3RTaEJVN1Q4RFVEZEFqVFFSMmJNaGhoZ3Vac1liVjQ?oc=5",
      "polarity": "negative",
      "weight": -1.4,
      "matched": [
@@ -112,17 +112,6 @@
      ]
     },
     {
-     "title": "Ghana Parliament approves GH¢41.72b for education in 2027 budget - Ghana Business News",
-     "source": "Ghana Business News",
-     "date": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUnVUdUhWSWxlZlZrZGluc1lUaHUwdnlJclFERWlFX2tkSUxBUG9uRVJiaE9pTzl1NHVEOHR5MkllcFBmNTNsRHpSbS1NMkstTlIwUzF4ZmRKYWlFMHpsUnFudUNweWxWZnoyaWtYUXJVNTE4dTYyY2lpNVZJdzZ1ZDRfanhXOHF3SWZFRndPTFhacElWQlNfRUpOZWMzMnl0XzhSMGN0eXVzSDVSa3VpTXdpRGdsZw?oc=5",
-     "polarity": "positive",
-     "weight": 1.05,
-     "matched": [
-      "+budget"
-     ]
-    },
-    {
      "title": "Colonial Law and Western Aid: The Foreign Roots of Ghana’s Anti-LGBTQ Bill - Jurist.org",
      "source": "Jurist.org",
      "date": "2026-12-04",
@@ -134,18 +123,18 @@
      ]
     },
     {
-     "title": "Bagbin directs ministers, BoG Governor to brief Parliament privately on cyberattacks on banks - Modern Ghana",
-     "source": "Modern Ghana",
-     "date": "2026-12-02",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjBJMUN6X2tscDZ2VW9iZF9scXZHT21BMGxfbzFOUlJUOVhtVmVQaTEyUWN1T1hBNkYtMEJxVWdpN012ZS0zTndiU0xab3RCckdqcTBfMGFDa0VGdWJYaTdCamplYUNzS2gzUWp3RGthZlN5SlZYX3laWXhCRnhjaU1FNG9kYVVUWG9RbF9aNHlmS2EwNmVv0gGWAUFVX3lxTE9raE1FaDlRSG40NnBxLVJjREhJa0hXd0tLSVRVQ3JkbUdlYjBMeTJBNTRQT1IwMzBZSGJpT0VqZFN0RjhCdlZVX2ctQndPZThQNlFYaWVQd3hRdDRWR0cwenM0NzVUaVRxTVpIckFhZmVYNkpWRGM0MU14Y0dSN0ZxREVBaDJ0VnBQNjdsN0FqZUQwTmo3Zw?oc=5",
+     "title": "Ghana bans preaching on buses with jail terms for offenders - BBC",
+     "source": "BBC",
+     "date": "2026-10-03",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTcVZubnhPV0d0S3RkQ0Z2OVpvZEQ3SU1QVzdYYUF2VkY0MzRrY002SjVQN0lYSkdQYVI2c1dGRzlrVVFBMWc1dFBfbnJPcnBIQmpIYUFLVGVVTXM?oc=5",
      "polarity": "negative",
-     "weight": -0.54,
+     "weight": -0.3,
      "matched": [
       "-ban"
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:40.722Z"
+   "fetchedAt": "2026-12-27T11:56:38.309Z"
   },
   "SN": {
    "code": "SN",
@@ -153,12 +142,12 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 7,
-   "items_before_dedup": 10,
+   "items_scored": 4,
+   "items_before_dedup": 6,
    "items_skipped_foreign_actor": 0,
-   "positives": 3,
-   "negatives": 4,
-   "net_signal": 0.94,
+   "positives": 2,
+   "negatives": 2,
+   "net_signal": 0.97,
    "legalAdj": 0,
    "corroborated": true,
    "evidence": [
@@ -185,33 +174,10 @@
      ]
     },
     {
-     "title": "Budget 2027 au Sénégal : les députés votent contre la première partie de la loi de finances - La Nouvelle Tribune",
-     "source": "La Nouvelle Tribune",
-     "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYXcwcV9lN0VGMEw1VnpuVnNkbjlDQ1VTakN3SDFWc00zdEZYOG5hMnY2aWJyZDIwSS1PT2JHY0JLYXluenhFd2lqQ3dPb0JLWjFNMnNqdXZXRGtfS1l4ZVh5LWRtZVVKN20yY1NJdmR5a05JWGItNm5GMHJNRUJiRVZaQUpHVmphU2xBU3A2MFFOTmpRcnA1OFREakxJREhueURGUmZCV3M0b2J4SjhvQmR0TkZqVzRsa201bG9pTkF4MXpnZFdBZQ?oc=5",
-     "polarity": "positive",
-     "weight": 0.9,
-     "matched": [
-      "+loi de finances",
-      "+budget"
-     ]
-    },
-    {
      "title": "VIDÉO. Sénégal: vers une possible dissolution de l'Assemblée nationale? - tv5monde",
      "source": "tv5monde",
      "date": "2026-12-03",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGY2VjZsNkJZV0lfajlmRDZpWm83aFVsbUZacWV4U3V4YlRpY3hMWnZVd1NIV3J4UWxOTE1BRlRFa0Z6SmUzY2cybEI4a1BoRWdNcllSQ3BwQWdZamtNX1lyMWV5NkZTMmlVQzV2bmIzNXE1bE5xdjYtM3lSdmczSm9Sd2lZaldEU09tQ0NhU3A1aF9aT1ZTaWNwYjNsRnZCY21vc3U4T0JoNHNxaEtqQm9OVE5KYm8?oc=5",
-     "polarity": "negative",
-     "weight": -0.68,
-     "matched": [
-      "-dissolution"
-     ]
-    },
-    {
-     "title": "DISSOLUTION DE L’ASSEMBLÉE NATIONALE : LE CHEF DE L’ÉTAT AFFIRME QUE SA DÉCISION SERA GUIDÉE PAR L’INTÉRÊT DU SÉNÉGAL - RADIO TELEVISION SENEGALAISE",
-     "source": "RADIO TELEVISION SENEGALAISE",
-     "date": "2026-11-29",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVndFR3gybzhxelhwQzkzV0l0cnh3SkFUVnJFbFVSQXVxXzI4YjRkTWpjTWREN2lkOG9iQ0dRZi1HTF9VSHlDQ1U2Sm9WR0dHeS1UUkh2b1hEVXV5YmRucXZWX0c5YkFNdEFmM19fRHA1T1dsUU51cXpMdnNGaHNFNUdyYWpBdThDaFY0MkJ3VHpPQ1lUaG1WRFdSSHFsaC04eFlBRmZNSUlRQU80d1B4ancwMnA5VFkwRllmd2p0aEdsaWp0ZGVhb25TYUI5QnFrWmFlQVFKUEVQM0RmcEVnTTlQT0tOeFRBUG9mU2V3?oc=5",
      "polarity": "negative",
      "weight": -0.68,
      "matched": [
@@ -228,20 +194,9 @@
      "matched": [
       "!homosexualité"
      ]
-    },
-    {
-     "title": "Sénégal : le Conseil constitutionnel censure la modification de la loi organique relative aux lois de finances - Financial Afrik",
-     "source": "Financial Afrik",
-     "date": "2026-10-15",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPblp0NFZnWVJpM0FJLVROWENCTTNpZEEwZ05Gb3h2eFBETkI2NS1GNEZ6RHBIdzVBTXZfSml2Q2pXVjJ1R1VBU3NrckpIWkt3SXB2YnpCb0UxdmdBMnBtaWhYUy1lWktZOURKaTc2Q0JncGVyODN0c0UxTWVNVkl1SjhOQ2lSUXZTN19vaWxvdlZTVmNkd1phNWJtOFJVbUxWMDVSVldPQUFZaGNBWTQ4X05DUGNJT3FmZmlFbFBsdGtkV2gzQWdxOC1LSkNRRnVFeGVYWF9XUk5mMHVhV1dfVUNkZkhSZw?oc=5",
-     "polarity": "negative",
-     "weight": -0.25,
-     "matched": [
-      "-censure"
-     ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:42.417Z"
+   "fetchedAt": "2026-12-27T11:56:39.992Z"
   },
   "BF": {
    "code": "BF",
@@ -315,7 +270,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:44.019Z"
+   "fetchedAt": "2026-12-27T11:56:41.627Z"
   },
   "ML": {
    "code": "ML",
@@ -328,7 +283,7 @@
    "items_skipped_foreign_actor": 0,
    "positives": 0,
    "negatives": 3,
-   "net_signal": -2.69,
+   "net_signal": -2.39,
    "legalAdj": -1,
    "corroborated": true,
    "evidence": [
@@ -360,20 +315,20 @@
      "date": "2026-11-11",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGlwdU52ckFvTEJRVWp4a3lJd090UDBTRFZzbWNuTkxFLVowT0p5WmxqUHVzbjN5ZklxOTZLQzl0di1Va1luS0NyTUhoT1JhSlN5b2c4MGZ0bzd2Qk5ONkZ6R0VpdTljUnlJLW16UXR4VjM5ckx6dU9kWmMwM001Si1MUmlBT1R0OWZZX2tfWEM5M1VFYmRBZ2I2bk5KdTVQbjl1WkxRVG5UR3B3cUFId194c0M?oc=5",
      "polarity": "negative",
-     "weight": -0.68,
+     "weight": -0.38,
      "matched": [
       "-expulsion"
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:45.735Z"
+   "fetchedAt": "2026-12-27T11:56:43.250Z"
   },
   "GN": {
    "code": "GN",
    "name": "Guinee",
    "language": "fr",
    "classifier": "lexicon_v1",
-   "items_scanned": 64,
+   "items_scanned": 60,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -383,7 +338,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:49:47.292Z"
+   "fetchedAt": "2026-12-27T11:56:44.807Z"
   },
   "BJ": {
    "code": "BJ",
@@ -401,8 +356,8 @@
    "corroborated": true,
    "evidence": [
     {
-     "title": "Bénin : le Parlement adopte le budget 2027 de 4 757 milliards FCFA - BENIN WEB TV",
-     "source": "BENIN WEB TV",
+     "title": "Bénin : le Parlement adopte le budget 2027 de 4 757 milliards FCFA - beninwebtv.com",
+     "source": "beninwebtv.com",
      "date": "2026-12-08",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTc1Z2Q1TWRyQ2NEWmFteXVqaF9FZy1pSS1oVHZXb3VfMENXRjNwUWF1dm9LUTI2ZUJCLVV4S3FUdmNHbWJnTHMzdEhidkFxaGI1bTQzeWl0UUNuZ2ViRTZIQjJrMmdrdVNJNlgyUVZHTzdJcnFnM2RrQy14LWRacTBB?oc=5",
      "polarity": "positive",
@@ -434,7 +389,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:48.874Z"
+   "fetchedAt": "2026-12-27T11:56:46.412Z"
   },
   "TG": {
    "code": "TG",
@@ -443,27 +398,27 @@
    "classifier": "lexicon_v1",
    "items_scanned": 100,
    "items_scored": 1,
-   "items_before_dedup": 1,
+   "items_before_dedup": 2,
    "items_skipped_foreign_actor": 0,
    "positives": 1,
    "negatives": 0,
-   "net_signal": 0.68,
+   "net_signal": 1.5,
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [
     {
-     "title": "Togo : l’Assemblée nationale adopte le budget 2027 de 2684 milliards FCFA - Togo First",
+     "title": "Togo : le budget 2027 adopté à 2684 milliards FCFA, en baisse de 2,2 % - Togo First",
      "source": "Togo First",
-     "date": "2026-11-27",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR2VKclo0dG16eVR2R3BsWHVmMS1WODAxTTA0UlF3ZFYta1k2N0xIaHBOX3BMOGJMdHY5aERuMUZoY0w1WG13bzNJY0FpdkNicElKUnlVaXB0UWVLa1NGLS1xSmpEWmY2amV6Ni1uYWNEQ1pYYnFiSXVGMmxjcVRVNG9mQjVmSVoxdXdvZ3Jzel9pMUs3d3VXQkVHanhyNjNJZy0tanVvUTZVYVM2Znl6LUlCc054WGtUNXd0ZVduN1l0LTIxM1M2ckVmYXlaaHM?oc=5",
+     "date": "2026-12-23",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZloyX055WVRaeUJBUkpfM19hZnctNmxoM3ByQ3ZIMTZLMm5Ca1M1QUJnRHgzdE5zQ3ZGM2Vqb2ZIQ1RsRkNtZlROcW8tUjBlamV1UUVoR3pNcENBdGE2RmlpVkF4Qi1URUVMbDd6OEtjZWc4RGExOXJ5b3EweldNRk9aaWMwMl8wUGlNUGlsMlpldFZ5U3J6LTdsdmEyQXZQZlZSMERmXzRxN29jY21xZktnUm5HWEk4ZjhVVDA3QUowZw?oc=5",
      "polarity": "positive",
-     "weight": 0.68,
+     "weight": 1.5,
      "matched": [
       "+budget"
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:50.511Z"
+   "fetchedAt": "2026-12-27T11:56:48.034Z"
   },
   "NE": {
    "code": "NE",
@@ -492,7 +447,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:52.241Z"
+   "fetchedAt": "2026-12-27T11:56:49.702Z"
   },
   "MR": {
    "code": "MR",
@@ -500,28 +455,16 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 1,
-   "items_before_dedup": 1,
+   "items_scored": 0,
+   "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
    "positives": 0,
-   "negatives": 1,
-   "net_signal": -0.38,
+   "negatives": 0,
+   "net_signal": 0,
    "legalAdj": 0,
    "corroborated": false,
-   "evidence": [
-    {
-     "title": "Le parti « Mauritanie en avant » appelle à une transition politique et à la dissolution du Parlement - Cridem",
-     "source": "Cridem",
-     "date": "2026-10-27",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FQ2lXWkxrVzdHdXBzbnFreWN0R3ExWV9DN1NiekdxM0xLaDJHelNEOExiUEg3U0d3b2NPcUgzVU45cmxwcXJDMkkxWU44cFdOdG9FSk9mTjNqQQ?oc=5",
-     "polarity": "negative",
-     "weight": -0.38,
-     "matched": [
-      "-dissolution"
-     ]
-    }
-   ],
-   "fetchedAt": "2026-12-26T11:49:53.881Z"
+   "evidence": [],
+   "fetchedAt": "2026-12-27T11:56:51.292Z"
   },
   "GW": {
    "code": "GW",
@@ -561,7 +504,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:55.515Z"
+   "fetchedAt": "2026-12-27T11:56:52.804Z"
   },
   "SL": {
    "code": "SL",
@@ -590,7 +533,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:57.426Z"
+   "fetchedAt": "2026-12-27T11:56:54.741Z"
   },
   "LR": {
    "code": "LR",
@@ -608,10 +551,10 @@
    "corroborated": false,
    "evidence": [
     {
-     "title": "Alexandra K. Zoe: Pass Liberia Anti-Corruption Court Bill - Wansom AI",
-     "source": "Wansom AI",
+     "title": "LACC Urges Swift Passage of Anti-Corruption Court Bill - The New Dawn Liberia",
+     "source": "The New Dawn Liberia",
      "date": "2026-12-10",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbzc5OVdSeWwwUUltLXFGRkM3anEtbGFlZ1ZPX3YyWGNYQWZ5QzBzTVdRV3lNUDVWWjBHcnZsaFJOUy1fZkVqZ1FSVTYxZ281NHhwWTdNYVBieHVmSGJqX1dnQnA5NzVqWXRzenJWVks1NTQ2Sl9vMGFOeUtBNzcyOXhiUUhQVlNNcm81VEFLSGxEN1lqeFFlYnlNbnU1M1paMVEzZWJRdTZXWUp3ZzNGVWpobEJ1YjhVZDJ3YUlTM0VWcWVoa1J2WEJXLTdWT3lSWF84?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTFlidU1PeHo5Q2FVQ1RsYl9ZYmVqcng0NUQyYS1TLVppWXVYT3lxWjNsZjYyNVE2RUNJVURrdTNNeVR0aE11b2dXMDM3QldSOEJVUXFkVUFDX2lWNVI0eVc1NnpvRkk4enEwUDFaa2stWmNJdHhRMEhieWwyWjBiRWRYc29MNnM0aFA4ZVk5YUkwYTg?oc=5",
      "polarity": "positive",
      "weight": 0.84,
      "matched": [
@@ -630,54 +573,14 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:49:59.146Z"
+   "fetchedAt": "2026-12-27T11:56:56.501Z"
   },
   "GM": {
    "code": "GM",
    "name": "Gambie",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 37,
-   "items_scored": 2,
-   "items_before_dedup": 2,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 2,
-   "net_signal": -1.34,
-   "legalAdj": 0,
-   "corroborated": true,
-   "evidence": [
-    {
-     "title": "Albania: Letter to the EU urging scrutiny over proposal seeking Parliamentary investigation into med... - IFJ - International Federation of Journalists - IFJ",
-     "source": "International Federation of Journalists - IFJ",
-     "date": "2026-12-14",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQSnZ2bHdmQVFYQlNWZDlkbW4tdXBTUU9SNE9aN0FNdEhpOTdKeVJFaDIzN3hDRy1QdF9keFZWOXc5T2ctZmVKS2hfN2V2aWZLaTg1X2l0a3o2a29iUXBzVEFzam54T1ZaUmNXUjJ4Ulh4ejVIM09DU3BiZUZSVVlBLWVZQzlXNzZ4aG0xd29QREozdGYyOFQ1QjhhWFdOelB0Si10RnR5Y1lPZDBxbEpXTDdqdkozVzdIWmhoQWxZdzFnYkUyeVdMVHFpeE9FRWFpVHZTT3d0M0x6Uno5SXBfcUw2UUhOdkFRVkp3WDN6Vnp6dnhKSGJaaTVBY3VCUXBjVGcyNXh4czhZZE00bXB4UklicXNwamtjcmxlM045YjIySG1JeU8zRGRHaFlEYlEtcFhkY0JkZ1lNdjNQQURGalNpckZ5cTVsTUxWTW50QjVRMU1FSmN4b2tGcWd3U2MtUWhST2ZxWDY2T1ZQdGs1NDJMUnlERlY5YXBBeVg1a2VqMkhCYUdfamtvQWM5eUxGM1IydklCbGtsZmZHMnhPRmJ2NUFHNms?oc=5",
-     "polarity": "negative",
-     "weight": -0.84,
-     "matched": [
-      "-ban"
-     ]
-    },
-    {
-     "title": "Myanmar: Junta attempts to file international criminal cases against five exiled media outlets - International Federation of Journalists - IFJ",
-     "source": "International Federation of Journalists - IFJ",
-     "date": "2026-10-14",
-     "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxOblhCUG5tX1VsZTVmY2dmQWdOeDk3NU0wdDNWMGMtTU5feHpNTlc3X0w0ZmU5bG5keVZ3eFF3SlQxMWN6REhyaGtwV1U4S2YxcnhOUW1yUzZmVDR2UHhOYl9PSEZlMW1FOC1PMmRhbFcxbHFUN0x1QVkya0NtUlNqdmRac1VoSzBKRVJkYVEzeTlnd3hxZTJHT2t0YnU3SlluWVhjTlozYVhvT0NEcmlCZGlkMlhhNU5reHJBcDAyNnl0TW40RndGdV9zcktsZFc4T1NnNUM5cEZYU2tZQ0dfS3BpOG5zZG9jdUxoRWVjYzl4WFByU1Z3TVhDVUJQYklWQmlUTGJWb0NnbXNObDJnUF9rSERGVnIyNEZNYlFQRmxidk1QU3pyUlVIOV9nZi1qV1BMT1pTMkNNVWFPLWxic0ZILWp1T3YzT29QSV9JYkl2MW5BcnJpTHlsYjhDb2lQWGxSVEc2XzRWS1ZjTFd2RVFMS0dpWnM5eHZlZ3Ixb0JSVzRYYmtxdlpsNGc3eVg5d0hoSTlGMkxyeXlWaktMRUFWVXFyTmM?oc=5",
-     "polarity": "negative",
-     "weight": -0.5,
-     "matched": [
-      "!junta"
-     ]
-    }
-   ],
-   "fetchedAt": "2026-12-26T11:50:00.650Z"
-  },
-  "CV": {
-   "code": "CV",
-   "name": "Cap-Vert",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 33,
+   "items_scanned": 31,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -687,7 +590,24 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:02.152Z"
+   "fetchedAt": "2026-12-27T11:56:58.069Z"
+  },
+  "CV": {
+   "code": "CV",
+   "name": "Cap-Vert",
+   "language": "en",
+   "classifier": "lexicon_v1",
+   "items_scanned": 31,
+   "items_scored": 0,
+   "items_before_dedup": 0,
+   "items_skipped_foreign_actor": 0,
+   "positives": 0,
+   "negatives": 0,
+   "net_signal": 0,
+   "legalAdj": 0,
+   "corroborated": false,
+   "evidence": [],
+   "fetchedAt": "2026-12-27T11:56:59.571Z"
   },
   "CM": {
    "code": "CM",
@@ -739,7 +659,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:03.753Z"
+   "fetchedAt": "2026-12-27T11:57:01.251Z"
   },
   "GA": {
    "code": "GA",
@@ -748,7 +668,7 @@
    "classifier": "lexicon_v1",
    "items_scanned": 100,
    "items_scored": 5,
-   "items_before_dedup": 6,
+   "items_before_dedup": 7,
    "items_skipped_foreign_actor": 0,
    "positives": 2,
    "negatives": 3,
@@ -801,10 +721,10 @@
      ]
     },
     {
-     "title": "Gabon : l’homosexualité s’invite au débat parlementaire au nom des valeurs culturelles - - Gabonactu.com",
-     "source": "Gabonactu.com",
-     "date": "2026-10-20",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHZMQ2NaYVZha1VkV2dmbHhUZnlfMGdlSnhtWVV1MTRnSmtuM1hMUWk5NEJBUUxMQk5tOF91YmVJZjVDN25jQUZjUTBvb0xKRDh3SGV0UnJZVU4yWnlCZHJ3ZlV2ZHhxR0pCTUlfZ1ItMmd5WE5CdXBZWXZJOWIza0hZZWlRRXdLdXRBNDJwQUdTckVkS0hRMTZpdmROelB5RFY1TnU2cElVMlN3X2Zfa2NCTzNpdlQxSTFVbmdn?oc=5",
+     "title": "Code pénal & homosexualité : au Gabon, un député propose jusqu’à 10 millions de francs d’amende - Juris-Intelligence",
+     "source": "Juris-Intelligence",
+     "date": "2026-10-16",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWNJWEo1dzlvbHBYS19KOU1TOUxRQ2JuTnVlblJBaktYeE9hZ0VzRzBtNkd0alZLMlhETjFxZkVhb3JsYzRubWpjUHFFak9xREd1ajdfeWVyNlNyUUZpWHdMQzNvSlY5dWFSRlYzQmRSdnV4Z3ViODkwcFhkQXhFTHRBNjRqTUtDUU9jaFdwZVl2RlgxeHpSLXlTYzBRbG10X0RVVDZSUzJxbUo0Yk5pV3EweXVSVlJmYWREVXNXLUYyZnBQdHZyX2FYbmZUUGFW?oc=5",
      "polarity": "negative",
      "weight": -0.45,
      "matched": [
@@ -812,7 +732,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:05.351Z"
+   "fetchedAt": "2026-12-27T11:57:02.956Z"
   },
   "CG": {
    "code": "CG",
@@ -829,7 +749,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:06.908Z"
+   "fetchedAt": "2026-12-27T11:57:04.592Z"
   },
   "CD": {
    "code": "CD",
@@ -846,7 +766,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:08.494Z"
+   "fetchedAt": "2026-12-27T11:57:06.247Z"
   },
   "CF": {
    "code": "CF",
@@ -863,7 +783,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:10.129Z"
+   "fetchedAt": "2026-12-27T11:57:07.893Z"
   },
   "TD": {
    "code": "TD",
@@ -914,14 +834,14 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:11.785Z"
+   "fetchedAt": "2026-12-27T11:57:09.484Z"
   },
   "GQ": {
    "code": "GQ",
    "name": "Guinee Equatoriale",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 11,
+   "items_scanned": 10,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -931,7 +851,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:13.317Z"
+   "fetchedAt": "2026-12-27T11:57:10.984Z"
   },
   "KE": {
    "code": "KE",
@@ -948,7 +868,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:15.026Z"
+   "fetchedAt": "2026-12-27T11:57:12.644Z"
   },
   "TZ": {
    "code": "TZ",
@@ -965,24 +885,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:16.536Z"
-  },
-  "UG": {
-   "code": "UG",
-   "name": "Ouganda",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 23,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:18.015Z"
+   "fetchedAt": "2026-12-27T11:57:14.105Z"
   },
   "RW": {
    "code": "RW",
@@ -1011,7 +914,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:19.689Z"
+   "fetchedAt": "2026-12-27T11:57:17.229Z"
   },
   "BI": {
    "code": "BI",
@@ -1040,24 +943,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:21.304Z"
-  },
-  "SS": {
-   "code": "SS",
-   "name": "Soudan du Sud",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 7,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:22.844Z"
+   "fetchedAt": "2026-12-27T11:57:18.960Z"
   },
   "ET": {
    "code": "ET",
@@ -1074,7 +960,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:24.338Z"
+   "fetchedAt": "2026-12-27T11:57:22.071Z"
   },
   "DJ": {
    "code": "DJ",
@@ -1091,31 +977,14 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:25.978Z"
-  },
-  "ER": {
-   "code": "ER",
-   "name": "Erythree",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 0,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:27.424Z"
+   "fetchedAt": "2026-12-27T11:57:23.722Z"
   },
   "SO": {
    "code": "SO",
    "name": "Somalie",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 13,
+   "items_scanned": 14,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -1125,7 +994,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:28.922Z"
+   "fetchedAt": "2026-12-27T11:57:26.903Z"
   },
   "SD": {
    "code": "SD",
@@ -1142,14 +1011,14 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:30.485Z"
+   "fetchedAt": "2026-12-27T11:57:28.538Z"
   },
   "ZA": {
    "code": "ZA",
    "name": "Afrique du Sud",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 33,
+   "items_scanned": 34,
    "items_scored": 2,
    "items_before_dedup": 2,
    "items_skipped_foreign_actor": 0,
@@ -1182,7 +1051,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:32.049Z"
+   "fetchedAt": "2026-12-27T11:57:30.129Z"
   },
   "MZ": {
    "code": "MZ",
@@ -1257,7 +1126,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:33.708Z"
+   "fetchedAt": "2026-12-27T11:57:31.753Z"
   },
   "ZW": {
    "code": "ZW",
@@ -1297,14 +1166,14 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:35.431Z"
+   "fetchedAt": "2026-12-27T11:57:33.526Z"
   },
   "ZM": {
    "code": "ZM",
    "name": "Zambie",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 16,
+   "items_scanned": 17,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -1314,7 +1183,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:36.902Z"
+   "fetchedAt": "2026-12-27T11:57:35.009Z"
   },
   "BW": {
    "code": "BW",
@@ -1322,12 +1191,12 @@
    "language": "en",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 2,
-   "items_before_dedup": 2,
+   "items_scored": 1,
+   "items_before_dedup": 1,
    "items_skipped_foreign_actor": 0,
-   "positives": 1,
+   "positives": 0,
    "negatives": 1,
-   "net_signal": -1.62,
+   "net_signal": -2,
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [
@@ -1341,20 +1210,9 @@
      "matched": [
       "!crackdown"
      ]
-    },
-    {
-     "title": "Botswana Parliament: Adopts National Health Insurance Policy, Prioritizing Primary Care - Wansom AI",
-     "source": "Wansom AI",
-     "date": "2026-09-27",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQV8zVVBqSGMwQk5lQjZwb0ZodXRaTnRwNVpCR0ZpLVI0YWlaNHhpMG8tTVFzVjM4OWRHcnA2elRnNk9ZYUJJazBNdldSaXluYVI1bkZRdUV4TjJITnhKZWFfZFZELUNhdWhRZUFVbGdkNm9Lb20xVWN0S1NWSXZ0V3BCQl9tbldjRTFLSHVwWF8xU2VDYVZGSlE5X2ZobU5QYXc4eEk2LWQ4cFl2elQ5R3JXdw?oc=5",
-     "polarity": "positive",
-     "weight": 0.38,
-     "matched": [
-      "+insurance"
-     ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:38.552Z"
+   "fetchedAt": "2026-12-27T11:57:36.736Z"
   },
   "NA": {
    "code": "NA",
@@ -1383,7 +1241,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:40.032Z"
+   "fetchedAt": "2026-12-27T11:57:38.211Z"
   },
   "MW": {
    "code": "MW",
@@ -1423,7 +1281,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:41.661Z"
+   "fetchedAt": "2026-12-27T11:57:39.882Z"
   },
   "AO": {
    "code": "AO",
@@ -1440,7 +1298,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:43.317Z"
+   "fetchedAt": "2026-12-27T11:57:41.563Z"
   },
   "MG": {
    "code": "MG",
@@ -1480,7 +1338,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:44.917Z"
+   "fetchedAt": "2026-12-27T11:57:43.172Z"
   },
   "MU": {
    "code": "MU",
@@ -1497,14 +1355,14 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:46.615Z"
+   "fetchedAt": "2026-12-27T11:57:44.893Z"
   },
   "SC": {
    "code": "SC",
    "name": "Seychelles",
    "language": "fr",
    "classifier": "lexicon_v1",
-   "items_scanned": 77,
+   "items_scanned": 76,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -1514,7 +1372,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:48.183Z"
+   "fetchedAt": "2026-12-27T11:57:46.513Z"
   },
   "SZ": {
    "code": "SZ",
@@ -1576,7 +1434,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:49.792Z"
+   "fetchedAt": "2026-12-27T11:57:48.136Z"
   },
   "LS": {
    "code": "LS",
@@ -1593,7 +1451,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:51.501Z"
+   "fetchedAt": "2026-12-27T11:57:49.865Z"
   },
   "KM": {
    "code": "KM",
@@ -1610,7 +1468,102 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:53.093Z"
+   "fetchedAt": "2026-12-27T11:57:51.520Z"
+  },
+  "MA": {
+   "code": "MA",
+   "name": "Maroc",
+   "language": "fr",
+   "classifier": "lexicon_v1",
+   "items_scanned": 100,
+   "items_scored": 7,
+   "items_before_dedup": 11,
+   "items_skipped_foreign_actor": 6,
+   "positives": 2,
+   "negatives": 5,
+   "net_signal": -0.88,
+   "legalAdj": 0,
+   "corroborated": true,
+   "evidence": [
+    {
+     "title": "Loi de finances 2027 : la commission des Finances adopte le texte en deuxième lecture - L'Opinion",
+     "source": "L'Opinion",
+     "date": "2026-12-07",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNaWpDTk5qVVhZSURZTUtKQ29jbGRqWl9TeUtiLVVaRDg4eGN0V1p2SFRaaTEyelVFVjZvZGMtR2pweWZZQ1Iwdmk5QmYzUUN0VHBBLW93Ul83MkUwNmViQlE5WDVWU0dxRUV1QWJ0ZllETVZhUWw3Yi05bE9ubTFFR2NSQjhma01KNEFlWW9DSmdsSWgtdG1hd3RsYXhPc0c2WU55RHdjTFg1V18zTGtId2pKZWFHZkJ2U29LaHFVbXMtcEhFLWVrNXFJNUdhWFhTZmVSWHJyNEJWWlp5TWxGWk00RHlFZEFpeUJWR180MGJ2UHhVZFllc1NDM011QjhoOGc?oc=5",
+     "polarity": "positive",
+     "weight": 1.4,
+     "matched": [
+      "+loi de finances"
+     ]
+    },
+    {
+     "title": "Maroc/social: Le parlement valide la réforme des pensions de retraite et des ayants droit - APAnews - Agence de Presse Africaine",
+     "source": "APAnews - Agence de Presse Africaine",
+     "date": "2026-12-23",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTzFrSi1ZMDlTY1pXWVIwc2tiVEJOMnJtSTJNcmItUVQ4WXNVZ2oyNGRqSFVsSm9heEZ0TUoyNUVPOXpfMm94N0gzVHZzSGtHUlNHQXdubWZxWW81aTh5bWFNSnFDVWxWaWVVUjlTdkJ6d1cwTGFWcDItbjFHUnVoMHI4Y3NNczMzSkp2ZHRzVDE2a3E0b2dsX0RNMXhxWHJDLWhKZ3ZlSjlvRGtzZGh4X0x3RGJqMzUxRS1DVQ?oc=5",
+     "polarity": "negative",
+     "weight": -1.2,
+     "matched": [
+      "-retrait"
+     ]
+    },
+    {
+     "title": "Maroc : La Chambre des représentants adopte le projet de loi de finances 2027 - Yabiladi.com",
+     "source": "Yabiladi.com",
+     "date": "2026-11-15",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR003Mk9UZy1ZcWlpUEdwWndiUk9rcGZYTzI3NUpuNUs4a3paSlZ2R05BX04zTEtzVXlzQkh6dWs2T0Nkb091aDZsUDczYUNrbXhtaERBYjJaYVJDVkhrVW9pc1FIWndSNnVwM3JKWEZwYklnVng5U19MNHBRVzlxVkstSy1ROU9ybnVnTTVjN0NySDY0VFZ5ZGc3UQ?oc=5",
+     "polarity": "positive",
+     "weight": 0.9,
+     "matched": [
+      "+loi de finances"
+     ]
+    },
+    {
+     "title": "La Chambre des conseillers adopte à l'unanimité trois projets de loi relatifs aux pensions de retraite - Maroc.ma",
+     "source": "Maroc.ma",
+     "date": "2026-12-16",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWEREc0RGcnllMGJqM2JoNUpEUlI5UGtVeVotU3ZldVNtNWtOdDRBekNaTjBwVUl2ZlBxZHBrWERCTjFwOFRPbzdpOUtDdGFyblF1anVNZjBnT3h0ckhtRm9XZDdFZ25MR3FpVk9DRHVFNnpiU3p1NEQ2RTZYS1hDVW1vS0tvdDJ2LWtFS3hDeDU1bFg5aTR6WlRGLVZiaEVmMVRCOWVaR0FBQ2U3YV9iTS1xaHBqY053OEZyenIyZ1NzQklwV0FHckJ3?oc=5",
+     "polarity": "negative",
+     "weight": -0.84,
+     "matched": [
+      "-retrait"
+     ]
+    },
+    {
+     "title": "Retraite : le Conseil de gouvernement adopte un projet de loi relatif aux pensions civiles - Maroc.ma",
+     "source": "Maroc.ma",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDdOcllPbDVlbW9Ddk5LLWlzd1YzNTFyMkd5bUF0VElhRDk5eHQwNWJyVC1oV05kMDZRR0hPY2hhakdObU1HeTdfRXRHMzhIcmdkblBWcHBVWUZHM0tsbDNZSjNIeGpCOGNNU2ZiNFNFN09RWUdPYkFMdGJpd3RLTzhSY0ZDLTc3LW43RUg3NkZ6anJLRVJaU2tPeHQ3TTUwSUUtUkd5ejM2NGxodjk0QV82X2dDR19iZmxN?oc=5",
+     "polarity": "negative",
+     "weight": -0.54,
+     "matched": [
+      "-retrait"
+     ]
+    },
+    {
+     "title": "Protection de l'enfance : menaces sur les séjours de rupture à l'étranger - Le Media Social",
+     "source": "Le Media Social",
+     "date": "2026-10-26",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ3d1OTVDaV8tNzZ3azRSaHdzUnpFUzQ1Nk5jZGhldUhGZDIyTWJPejBwdFczYXJjSzBvMkdlZV94d3RWQTUxeW05Yi1FTGlmSlVYbDQ2NFN0UG0xeHZORVoycXJaWEhKYVBMaFJlLU9ZU3VCcTN3WnJhX2VZNjZTUXNZb1d1X3JWRjNMdzhfWDdNeDZRQnFTYnlzOGF5SXByOWNBcjlZTGFQU1k?oc=5",
+     "polarity": "negative",
+     "weight": -0.3,
+     "matched": [
+      "-rupture"
+     ]
+    },
+    {
+     "title": "Démarchage téléphonique : comment les centres d'appels au Maroc et en Tunisie s'adaptent à l'interdiction française - Les Echos",
+     "source": "Les Echos",
+     "date": "2026-10-21",
+     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRTg3ZnY2Wk1CVjhpbkVLSGVVRVpuVVZJUmdYbjBQSkdIRjRvbzFwSWc0RnlxM3d2eExpaEcwbVdoYUVVVGQ0Nkw4YktYZmdjUDl1SktDbFNobExtanA2bU9ONkNoRHpoN0FIUmFuVUZRek9NYlhnS2d3LWFTSmtBQmpDdUx6ekdkZTJCZkl1djhaRTBBY1FOR21yajgzQnA4SWNlV3NVOEVIWU9ZSUNZOTJwWDJPbXpmdEppTjh3WG9JVmdjMVVPaGFCVFo5bWRKdEVpRlFKME1MQjN0TmZqcTdXZHJXNzU0cVY3TXNhNlA1Mk5ENFFFLTBKV1Jtdw?oc=5",
+     "polarity": "negative",
+     "weight": -0.3,
+     "matched": [
+      "-interdiction"
+     ]
+    }
+   ],
+   "fetchedAt": "2026-12-27T11:57:53.143Z"
   },
   "TN": {
    "code": "TN",
@@ -1672,14 +1625,14 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:56.317Z"
+   "fetchedAt": "2026-12-27T11:57:54.813Z"
   },
   "EG": {
    "code": "EG",
    "name": "Egypte",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 25,
+   "items_scanned": 26,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -1689,7 +1642,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:50:57.823Z"
+   "fetchedAt": "2026-12-27T11:57:56.362Z"
   },
   "DZ": {
    "code": "DZ",
@@ -1762,7 +1715,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:50:59.398Z"
+   "fetchedAt": "2026-12-27T11:57:57.940Z"
   },
   "LY": {
    "code": "LY",
@@ -1779,7 +1732,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-26T11:51:00.953Z"
+   "fetchedAt": "2026-12-27T11:57:59.440Z"
   },
   "CI": {
    "code": "CI",
@@ -1886,7 +1839,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-26T11:51:02.593Z"
+   "fetchedAt": "2026-12-27T11:58:01.132Z"
   }
  }
 }
