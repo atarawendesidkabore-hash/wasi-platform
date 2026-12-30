@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T13:49:46.682Z",
+ "generatedAt": "2026-12-30T13:01:23.891Z",
  "source": "Google News RSS (legislative & regulatory query per country)",
  "classifier": "lexicon_v1",
  "adjustment_range": [
@@ -18,28 +18,16 @@
    "language": "en",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 1,
-   "items_before_dedup": 1,
+   "items_scored": 0,
+   "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
-   "positives": 1,
+   "positives": 0,
    "negatives": 0,
-   "net_signal": 1.5,
+   "net_signal": 0,
    "legalAdj": 0,
    "corroborated": false,
-   "evidence": [
-    {
-     "title": "Anambra Governor Signs 2027 Budget into Law - Voice of Nigeria",
-     "source": "Voice of Nigeria",
-     "date": "2026-12-29",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Zb3hlb1phUWFyNzVSNDhXcXNfQ2RTcFVMcWJHbzBLNDN4TFMydVRSTVpHNS1ZbVhDSE1MdFdjRDNBRjMzaGR3WjdlaDQ1VnBVcUF6M3QxNE5tV0FqWlV3b0RpdjZ4dVhjcjBCUXVDRXk?oc=5",
-     "polarity": "positive",
-     "weight": 1.5,
-     "matched": [
-      "+budget"
-     ]
-    }
-   ],
-   "fetchedAt": "2026-12-29T13:48:22.040Z"
+   "evidence": [],
+   "fetchedAt": "2026-12-30T12:59:53.357Z"
   },
   "GH": {
    "code": "GH",
@@ -47,12 +35,12 @@
    "language": "en",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 10,
-   "items_before_dedup": 38,
+   "items_scored": 9,
+   "items_before_dedup": 36,
    "items_skipped_foreign_actor": 0,
    "positives": 2,
-   "negatives": 8,
-   "net_signal": -7.06,
+   "negatives": 7,
+   "net_signal": -6.52,
    "legalAdj": -2,
    "corroborated": true,
    "evidence": [
@@ -145,7 +133,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:23.682Z"
+   "fetchedAt": "2026-12-30T12:59:55.073Z"
   },
   "SN": {
    "code": "SN",
@@ -230,7 +218,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:25.334Z"
+   "fetchedAt": "2026-12-30T12:59:56.797Z"
   },
   "BF": {
    "code": "BF",
@@ -243,7 +231,7 @@
    "items_skipped_foreign_actor": 0,
    "positives": 1,
    "negatives": 4,
-   "net_signal": -3.26,
+   "net_signal": -2.66,
    "legalAdj": -1,
    "corroborated": true,
    "evidence": [
@@ -253,7 +241,7 @@
      "date": "2026-12-22",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUQwZk1xb0hUWl9nTE9vSmpsaEl6QUlGTEV2alBaM1lORUtQSS1hckZ1amYxZHRqUDE4QmtRdUNPRVFpRVFvZVN2aUJzQVJWMXhza3VwRlRkTFZIem93RkVRR21JeUZQYVAtaXNYY20tUUZILVVZaTFrcnZuU3lOUGJlRENfbHlDRXFBUnBkUnM0S195Ml8wOGx2eUZ2bUFU?oc=5",
      "polarity": "negative",
-     "weight": -2,
+     "weight": -1.4,
      "matched": [
       "!junte"
      ]
@@ -304,7 +292,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:27.020Z"
+   "fetchedAt": "2026-12-30T12:59:58.443Z"
   },
   "ML": {
    "code": "ML",
@@ -344,7 +332,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:28.644Z"
+   "fetchedAt": "2026-12-30T13:00:00.344Z"
   },
   "GN": {
    "code": "GN",
@@ -352,16 +340,28 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 63,
-   "items_scored": 0,
-   "items_before_dedup": 0,
+   "items_scored": 1,
+   "items_before_dedup": 1,
    "items_skipped_foreign_actor": 0,
-   "positives": 0,
+   "positives": 1,
    "negatives": 0,
-   "net_signal": 0,
+   "net_signal": 1.5,
    "legalAdj": 0,
    "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:30.141Z"
+   "evidence": [
+    {
+     "title": "Budget 2027 : l’Assemblée nationale adopte le volet recettes, le gouvernement table sur 60 735 milliards GNF - Guineematin.com",
+     "source": "Guineematin.com",
+     "date": "2026-12-29",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORTdCLXlKTWdpMERqdEM1Ul9vdjk5QmxBSUJIZU4yOWhtaVNQSEhyNVc1R09NYnBZbUt1OHVFblBMQ0RMZmFWeW8wcWNaNnp1R1FkRUtjNnZ1ckdPVElGS3NyWFpCZWwweUJWMHRvMVpWZnZHMFd5ejJOZkVHNEI3ZUlqXzJqR2Fpc0dRY2NJTUQ3clZ2c2hFMUxkMGdCWFRZakhjRklQb2lmWnAyNlBOZWp2b2dURVo1TDBDTlBVUkx6UXNXWXB3TVBiSjBlSmMyZ1NzVFpIYw?oc=5",
+     "polarity": "positive",
+     "weight": 1.5,
+     "matched": [
+      "+budget"
+     ]
+    }
+   ],
+   "fetchedAt": "2026-12-30T13:00:01.886Z"
   },
   "BJ": {
    "code": "BJ",
@@ -369,22 +369,33 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 3,
-   "items_before_dedup": 3,
+   "items_scored": 4,
+   "items_before_dedup": 4,
    "items_skipped_foreign_actor": 0,
-   "positives": 2,
+   "positives": 3,
    "negatives": 1,
-   "net_signal": 1.3,
-   "legalAdj": 0,
+   "net_signal": 2.43,
+   "legalAdj": 1,
    "corroborated": true,
    "evidence": [
+    {
+     "title": "Italie : le Parlement adopte un budget 2027 qui creuse le déficit - BENIN WEB TV",
+     "source": "BENIN WEB TV",
+     "date": "2026-12-29",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDJ1VGp2UTZ6dDdnV0tfaE5yTWFCRHRQbHFvY0tQaUVVV1ZnN0tILVdpbk1oVThPODYtU2RNZExGS2hzTmo2d050VmlWdHpHZVRjQkN1Sy05T1hYRmt6cnNFajJISmJqbWR5ekQ0X3JmWi1JU3kyRDZPOXZEU2hNdlFJSmRxMGV6cUtlT2k0WHU?oc=5",
+     "polarity": "positive",
+     "weight": 1.5,
+     "matched": [
+      "+budget"
+     ]
+    },
     {
      "title": "Bénin : le Parlement adopte le budget 2027 de 4 757 milliards FCFA - BENIN WEB TV",
      "source": "BENIN WEB TV",
      "date": "2026-12-08",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTc1Z2Q1TWRyQ2NEWmFteXVqaF9FZy1pSS1oVHZXb3VfMENXRjNwUWF1dm9LUTI2ZUJCLVV4S3FUdmNHbWJnTHMzdEhidkFxaGI1bTQzeWl0UUNuZ2ViRTZIQjJrMmdrdVNJNlgyUVZHTzdJcnFnM2RrQy14LWRacTBB?oc=5",
      "polarity": "positive",
-     "weight": 1.05,
+     "weight": 0.68,
      "matched": [
       "+budget"
      ]
@@ -412,7 +423,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:31.837Z"
+   "fetchedAt": "2026-12-30T13:00:03.594Z"
   },
   "TG": {
    "code": "TG",
@@ -441,7 +452,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:33.488Z"
+   "fetchedAt": "2026-12-30T13:00:05.255Z"
   },
   "NE": {
    "code": "NE",
@@ -470,7 +481,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:35.120Z"
+   "fetchedAt": "2026-12-30T13:00:10.721Z"
   },
   "MR": {
    "code": "MR",
@@ -510,14 +521,14 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:36.684Z"
+   "fetchedAt": "2026-12-30T13:00:12.350Z"
   },
   "GW": {
    "code": "GW",
    "name": "Guinee-Bissau",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 41,
+   "items_scanned": 42,
    "items_scored": 3,
    "items_before_dedup": 3,
    "items_skipped_foreign_actor": 0,
@@ -561,7 +572,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:38.205Z"
+   "fetchedAt": "2026-12-30T13:00:13.952Z"
   },
   "SL": {
    "code": "SL",
@@ -578,7 +589,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:40.140Z"
+   "fetchedAt": "2026-12-30T13:00:15.816Z"
   },
   "LR": {
    "code": "LR",
@@ -587,7 +598,7 @@
    "classifier": "lexicon_v1",
    "items_scanned": 100,
    "items_scored": 2,
-   "items_before_dedup": 3,
+   "items_before_dedup": 2,
    "items_skipped_foreign_actor": 0,
    "positives": 1,
    "negatives": 1,
@@ -618,7 +629,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:41.883Z"
+   "fetchedAt": "2026-12-30T13:00:17.577Z"
   },
   "GM": {
    "code": "GM",
@@ -635,7 +646,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:43.386Z"
+   "fetchedAt": "2026-12-30T13:00:19.104Z"
   },
   "CV": {
    "code": "CV",
@@ -652,7 +663,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:44.869Z"
+   "fetchedAt": "2026-12-30T13:00:20.634Z"
   },
   "CM": {
    "code": "CM",
@@ -660,37 +671,15 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 4,
-   "items_before_dedup": 4,
+   "items_scored": 1,
+   "items_before_dedup": 1,
    "items_skipped_foreign_actor": 0,
-   "positives": 3,
-   "negatives": 1,
-   "net_signal": 2.53,
-   "legalAdj": 1,
-   "corroborated": true,
+   "positives": 1,
+   "negatives": 0,
+   "net_signal": 0.9,
+   "legalAdj": 0,
+   "corroborated": false,
    "evidence": [
-    {
-     "title": "Loi de finances 2027 : Paul Biya signe pendant que le Cameroun fête Noël - 237online.com",
-     "source": "237online.com",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjV183M0oxd3o5ZURRakpfeXcxbnEtWlc1S2Y0c2NfYUdGQ0taanhnZENxM05PVUYxeHd6TXEwQm15UVBFdDc5dEF3UVl2T0Q1S3FpNXVZRTJ5VDRUSnZNbndHYWw?oc=5",
-     "polarity": "positive",
-     "weight": 2,
-     "matched": [
-      "+loi de finances"
-     ]
-    },
-    {
-     "title": "Loi contre le tribalisme au Cameroun : peines et sanctions - 237online.com",
-     "source": "237online.com",
-     "date": "2026-12-20",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6eDUwX3EyY0hoYXFEVzROTTI0aWpEckZwUllTZ0FiM0IxdkRiVXNiQXVEc0RBcVVKOHJudTlZTGpTQ1o3a2dwUHZxOEg3NFp1cktFSVVWWHpRX2FKVllza3JnWFhjNWhaWHAzUXpjRmthTzdfSHc?oc=5",
-     "polarity": "negative",
-     "weight": -1.05,
-     "matched": [
-      "-sanctions"
-     ]
-    },
     {
      "title": "Cameroun : Loi de finances 2027, 9 732,2 milliards FCFA votés, qu'est-ce qui va changer pour votre argent, commerce et patrimoine - Koaci",
      "source": "Koaci",
@@ -702,20 +691,9 @@
       "+loi de finances",
       "+commerce"
      ]
-    },
-    {
-     "title": "Cameroun : le Sénat adopte la loi de règlement du budget 2025 - Actu Cameroun",
-     "source": "Actu Cameroun",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSk1yck9FWDVvMzUzenQ2TlJIeWVXZ1l3Ymt6SVludWw1cFJXOWpqY1RUMzV3MjhvMDgyQU1Od0dvMzRERXRtcWExaHZhb2FDWGVHajFCdFlNSTlEbmwzQlgtOHA2MEdhNVpDQkEteUc3WFpidmlhSDllaTdFSW5jcEF3SHNhRHlUQTRNazhNVHJPZUFFYUZhTWhreE0?oc=5",
-     "polarity": "positive",
-     "weight": 0.68,
-     "matched": [
-      "+budget"
-     ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:46.456Z"
+   "fetchedAt": "2026-12-30T13:00:22.373Z"
   },
   "GA": {
    "code": "GA",
@@ -788,7 +766,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:48.116Z"
+   "fetchedAt": "2026-12-30T13:00:24.114Z"
   },
   "CG": {
    "code": "CG",
@@ -805,7 +783,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:49.725Z"
+   "fetchedAt": "2026-12-30T13:00:25.792Z"
   },
   "CD": {
    "code": "CD",
@@ -822,7 +800,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:51.343Z"
+   "fetchedAt": "2026-12-30T13:00:27.425Z"
   },
   "CF": {
    "code": "CF",
@@ -839,7 +817,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:52.958Z"
+   "fetchedAt": "2026-12-30T13:00:29.099Z"
   },
   "TD": {
    "code": "TD",
@@ -847,20 +825,20 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 3,
-   "items_before_dedup": 5,
+   "items_scored": 4,
+   "items_before_dedup": 6,
    "items_skipped_foreign_actor": 0,
-   "positives": 3,
+   "positives": 4,
    "negatives": 0,
-   "net_signal": 2.48,
+   "net_signal": 3.38,
    "legalAdj": 1,
    "corroborated": true,
    "evidence": [
     {
-     "title": "Tchad : la loi de finances 2027 promulguée — Actualité Tchad - Juris-Intelligence",
+     "title": "Le Sénat adopte le projet de loi de finances 2027 — Actualité Tchad - Juris-Intelligence",
      "source": "Juris-Intelligence",
-     "date": "2026-12-07",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmF2b2ZZdDBnc29kYzd4OFFueUZTU1djbzZ6UzBMZDdETjNRZ0MxenhmZzBHX2FDLTRsZ3M3Z2lyNi1CYXlrLXdnMlRLNXZOeVZnMWNrWEo2QU0tdlo0U29DOFkwTWNHdExJNlNPSDRVSkpDeUE5V09JOUhGUG1jT3lvYlkwbjJCQldON3hoZ0U3eVg5Y05TRFJCYlY4TlFOZFptSXh2Z3M?oc=5",
+     "date": "2026-12-03",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTkc1TEdhRUk0dkZiUXJyZlFsSEFRRjUwLTdMTEFYT2Q4ZFRIanFRLTd5dWhGUGwzMDdTVXU4XzVDOGhzN1JQUDRMclg1ZlRSWk8wc0Nyb1RCVlR5ZTY3Mk9ycXgtS1ZMTXAydU9wdEtfLVltcUN5VFVkZ19ELTM1MTVrQ1BpQUFFQVNqWVdmWTVRRXdCakxxRjNjb0hnYmxxQVpySkx3ZWhYNWp0bG9hMGhtaDU?oc=5",
      "polarity": "positive",
      "weight": 0.9,
      "matched": [
@@ -879,6 +857,17 @@
      ]
     },
     {
+     "title": "Sénégal : la loi de finances rectificative 2026 entre en vigueur par décret - Tchadinfos",
+     "source": "Tchadinfos",
+     "date": "2026-11-19",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzdneEhQMXNhMGotUlhxRjcwZ2kydElRaFBPWTNHRmV1bDB1cGFCRzVfUTc1RlVfUi14Q1BWcGpnTW9vZE9mdG9Sc2pCaEJ3WVFLQ0lKYlpPRGN5Z0llZE13bEJCNThYVDBRQVRFU2pFOXhFZ2oyRUg0QjREazRySVhqSVllTXlscVY5V1JvR2dFUUVwLVV2dEZGOWt1RmNJVG1qRXNKejhzaU13?oc=5",
+     "polarity": "positive",
+     "weight": 0.9,
+     "matched": [
+      "+loi de finances"
+     ]
+    },
+    {
      "title": "TCHAD : l’Assemblée nationale adopte le budget 2027, un record de plus de 3 000 Mrds de FCFA - APAnews - Agence de Presse Africaine",
      "source": "APAnews - Agence de Presse Africaine",
      "date": "2026-11-23",
@@ -890,7 +879,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:48:54.572Z"
+   "fetchedAt": "2026-12-30T13:00:30.722Z"
   },
   "GQ": {
    "code": "GQ",
@@ -907,7 +896,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:56.079Z"
+   "fetchedAt": "2026-12-30T13:00:32.242Z"
   },
   "KE": {
    "code": "KE",
@@ -924,7 +913,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:57.748Z"
+   "fetchedAt": "2026-12-30T13:00:33.972Z"
   },
   "TZ": {
    "code": "TZ",
@@ -941,7 +930,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:48:59.263Z"
+   "fetchedAt": "2026-12-30T13:00:35.483Z"
   },
   "UG": {
    "code": "UG",
@@ -958,7 +947,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:00.874Z"
+   "fetchedAt": "2026-12-30T13:00:37.100Z"
   },
   "RW": {
    "code": "RW",
@@ -987,7 +976,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:02.552Z"
+   "fetchedAt": "2026-12-30T13:00:38.731Z"
   },
   "BI": {
    "code": "BI",
@@ -1016,14 +1005,14 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:04.154Z"
+   "fetchedAt": "2026-12-30T13:00:40.362Z"
   },
   "SS": {
    "code": "SS",
    "name": "Soudan du Sud",
    "language": "en",
    "classifier": "lexicon_v1",
-   "items_scanned": 7,
+   "items_scanned": 11,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -1033,7 +1022,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:05.663Z"
+   "fetchedAt": "2026-12-30T13:00:41.910Z"
   },
   "ET": {
    "code": "ET",
@@ -1050,7 +1039,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:07.147Z"
+   "fetchedAt": "2026-12-30T13:00:43.425Z"
   },
   "DJ": {
    "code": "DJ",
@@ -1067,7 +1056,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:08.781Z"
+   "fetchedAt": "2026-12-30T13:00:45.081Z"
   },
   "ER": {
    "code": "ER",
@@ -1084,7 +1073,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:10.252Z"
+   "fetchedAt": "2026-12-30T13:00:46.559Z"
   },
   "SO": {
    "code": "SO",
@@ -1101,7 +1090,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:11.710Z"
+   "fetchedAt": "2026-12-30T13:00:48.057Z"
   },
   "SD": {
    "code": "SD",
@@ -1118,47 +1107,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:13.204Z"
-  },
-  "ZA": {
-   "code": "ZA",
-   "name": "Afrique du Sud",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 36,
-   "items_scored": 2,
-   "items_before_dedup": 2,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 2,
-   "net_signal": -1.08,
-   "legalAdj": 0,
-   "corroborated": true,
-   "evidence": [
-    {
-     "title": "Ramaphosa withdraws from Jordan humanitarian law conference - APAnews - Agence de Presse Africaine",
-     "source": "APAnews - Agence de Presse Africaine",
-     "date": "2026-12-06",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUIyaGRINDc4eVQxckhHQzhRNjRURnZZMHhFY19kR0lJaFlKQjBBbTBXcHV1UW9feUt1MFM3VXBpV09MNXRGWUdxMkt6OEVsYnpPXzlwb1B0Q05SNmhHM2hvcXUxTDFrWG5PNWVJcFo4Vi1CVjk2ZVZuamUtcHBpTGxoVEY4UW8?oc=5",
-     "polarity": "negative",
-     "weight": -0.54,
-     "matched": [
-      "-withdraws"
-     ]
-    },
-    {
-     "title": "South Africa: A R40 billion gas project in Durban aims for 2031 - Bénin Web TV",
-     "source": "Bénin Web TV",
-     "date": "2026-11-24",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVh0TnBUYzR2OGdSVnNVaGdYT2pnLUFyVC1KVEZIX0p4Zy1tNHNnMzdnX0JZbV9oNmYzYWtQbmx6SGdBdzRNOWtZRGRlOWs5WVdsNUdUSUFRSVYwTjluZlBaOEd2ZS1iVTdNd2xLVmxFZnFUZEwtSmJzWHJCV0sxMEpQdjE1V1NJZmoyUGgwbGdVZw?oc=5",
-     "polarity": "negative",
-     "weight": -0.54,
-     "matched": [
-      "-ban"
-     ]
-    }
-   ],
-   "fetchedAt": "2026-12-29T13:49:14.728Z"
+   "fetchedAt": "2026-12-30T13:00:49.636Z"
   },
   "MZ": {
    "code": "MZ",
@@ -1246,7 +1195,7 @@
     {
      "title": "Mozambique Adopts New IP Strategy With Focus On AI And Digital Transformation - Legal 500",
      "source": "Legal 500",
-     "date": "2026-10-25",
+     "date": "2026-11-02",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNF9CemdTV2hrRmNia0JCVDZDQ1BJX24wS1hUd19aajlpY0g2djBFUDRIV0lwRGQ4MjhWMFRBU2ZuRVJ4eVIybUF3Zll5TkZzb0JqWXFJNkVkRWE1S1pZeTZJLWhGSG5hTTRHX3ZveVBsejdBcnFxRTcyQnU4YURFbm54Q3NYeDBvNDYyQmVYczdFVFM0QzlOMHpZZTRlbUt6TUwtNHc3ajVHYTByMFhwUUpwd1A3OGU2VDBuTEU3TFdpdjJIMUU3WVhnNWJuM1BXbmw5WXg3WU1CNGJiM0FtX1J3?oc=5",
      "polarity": "positive",
      "weight": 0.38,
@@ -1255,7 +1204,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:16.370Z"
+   "fetchedAt": "2026-12-30T13:00:53.021Z"
   },
   "ZW": {
    "code": "ZW",
@@ -1263,26 +1212,15 @@
    "language": "en",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 2,
-   "items_before_dedup": 2,
+   "items_scored": 1,
+   "items_before_dedup": 1,
    "items_skipped_foreign_actor": 0,
    "positives": 0,
-   "negatives": 2,
-   "net_signal": -2.25,
-   "legalAdj": -1,
-   "corroborated": true,
+   "negatives": 1,
+   "net_signal": -1.05,
+   "legalAdj": 0,
+   "corroborated": false,
    "evidence": [
-    {
-     "title": "Zimbabwe may delay lithium concentrate export ban, grant quotas - Mining.com",
-     "source": "Mining.com",
-     "date": "2026-12-24",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUxIQlFKQXM3SEFqZGp5cTdiTmdIYWlpdUxqQlhsSjh0a1RLTWs1ZGs1TjVlRE5ZTnNYeUl2YzdYSTRQX0kxQTcyY0ItWTZKMDZVSVBXdnBVRzJCc1NRTjI0d3J0V0l1MWs4bnZSbGNkOWhQRGlSM043TS04cUNnVE80cm1sa2FzRXRXZ01MSXVzMmdx?oc=5",
-     "polarity": "negative",
-     "weight": -1.2,
-     "matched": [
-      "-ban"
-     ]
-    },
     {
      "title": "Zimbabwe takes final steps to abolish death penalty - FairPlanet",
      "source": "FairPlanet",
@@ -1295,24 +1233,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:18.070Z"
-  },
-  "ZM": {
-   "code": "ZM",
-   "name": "Zambie",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 17,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:19.528Z"
+   "fetchedAt": "2026-12-30T13:00:54.907Z"
   },
   "BW": {
    "code": "BW",
@@ -1320,39 +1241,28 @@
    "language": "en",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 2,
-   "items_before_dedup": 2,
+   "items_scored": 1,
+   "items_before_dedup": 1,
    "items_skipped_foreign_actor": 0,
    "positives": 0,
-   "negatives": 2,
-   "net_signal": -1.7,
-   "legalAdj": -1,
-   "corroborated": true,
+   "negatives": 1,
+   "net_signal": -2,
+   "legalAdj": 0,
+   "corroborated": false,
    "evidence": [
     {
      "title": "Suspect arrested with pangolin scales in South Africa-Botswana cross-border crime crackdown - IOL",
      "source": "IOL",
-     "date": "2026-12-21",
+     "date": "2026-12-28",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ1dXMlZWYmt3X3Q5aS1vSkZkd0VkOElTRmNIRlgzRlFucU9ZVXgxZU81RENwWUlUQzRtTTVMZGtjZGs2RzcxVEczQjctTTNYLWxkdXgyN2VId01McXBxUzBIcXBfNEZvaFpBUnNuYVdFeEZNdjV4WEhmbXB2WlFpNmFNckkzUXFUdVc5Sld4SkQzMVc1WThCWTBzdTBpbjFJMFRDYzlTUjBMRzQ1aWVSQVpxVk0tNkJKTXB4X050M3dCcXpKNVJYWUtOck8tOFl2Rmh6Qk9vOG50ZnM?oc=5",
      "polarity": "negative",
-     "weight": -1.4,
+     "weight": -2,
      "matched": [
       "!crackdown"
      ]
-    },
-    {
-     "title": "Botswana’s abandoned projects leave taxpayers holding the bill - Weekend Post",
-     "source": "Weekend Post",
-     "date": "2026-10-19",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVg4NzBxZmpYNkQ2bEhoc2VvalBEV2hDNGdLRGlCX3NWaC1NanAtSUtfaGJYam1STFJPbWQ1NWVrZTdLaTZFYXl1VUpPZ1dEaEdhUlZBZWNDWkVYNUozVnJQbFhoYnBsTElRLU9XM2kxeHMyYWtaQl9qdjBEcXcyeDNuTUVmdDJENkgyaTBSRTliUQ?oc=5",
-     "polarity": "negative",
-     "weight": -0.3,
-     "matched": [
-      "-ban"
-     ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:21.249Z"
+   "fetchedAt": "2026-12-30T13:00:58.092Z"
   },
   "NA": {
    "code": "NA",
@@ -1381,53 +1291,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:22.686Z"
-  },
-  "MW": {
-   "code": "MW",
-   "name": "Malawi",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 100,
-   "items_scored": 1,
-   "items_before_dedup": 1,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 1,
-   "net_signal": -0.54,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [
-    {
-     "title": "‘Absence is not incapacity’: activist Kambanje defends Mutharika against Malawi Law Society - Nyasa Times",
-     "source": "Nyasa Times",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlMwa0pPdklYSmExbHJLYTV4QW5wOUg5R3pYN2c2RVpDb2hSV1d0TkxOWDdoZzIxUEtqc0Z2SEhaS1lvSG9fNnRyQmhuRTkyc2pZYnFTcklVWUNmSWg1elNBZzJyTmg3U2pURDE4cU9qYzh1NURSaFNEWjVJamU5Ukw5TXQ0dDAwWU1CaHNla1F5d01wdlVaTGlaaVNYRmZxLV9SVUlvSnFIYjliUGFvTVRFWmJLVTA?oc=5",
-     "polarity": "negative",
-     "weight": -0.54,
-     "matched": [
-      "-ban"
-     ]
-    }
-   ],
-   "fetchedAt": "2026-12-29T13:49:24.339Z"
-  },
-  "AO": {
-   "code": "AO",
-   "name": "Angola",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 100,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:26.049Z"
+   "fetchedAt": "2026-12-30T13:00:59.736Z"
   },
   "MG": {
    "code": "MG",
@@ -1436,11 +1300,11 @@
    "classifier": "lexicon_v1",
    "items_scanned": 100,
    "items_scored": 2,
-   "items_before_dedup": 6,
+   "items_before_dedup": 5,
    "items_skipped_foreign_actor": 0,
    "positives": 1,
    "negatives": 1,
-   "net_signal": 0.35,
+   "net_signal": 0.72,
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [
@@ -1461,37 +1325,20 @@
      "date": "2026-12-08",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWFRiV1AtdmI3d21ISXczdkRQNU81N24wWjZFV2FPZjdKZ0J3b1o5S3dEbXpzem5GbXZBdF8wSVlzNm9hNVhmaVhyNU5DdXVwZ1VYWVdHZVA0eW91RDUtQU5ONHdlcGZlb1dtTGc1OTlKSXBSaWdZUGUyNWhGSUx5Q0I4OGNmbkxpNzlPODNzSkVFZHNzZWl5WTUxUVVBTEtMVjdDQlc5SndhdTduX3JVVDl5OHZFejlwX1dYc2pITWw1QUJoZEhtclBzRURCa3RMbHJzTlpxVDhqRGpxamZnSElR?oc=5",
      "polarity": "negative",
-     "weight": -1.05,
+     "weight": -0.68,
      "matched": [
       "-dissolution"
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:27.669Z"
-  },
-  "MU": {
-   "code": "MU",
-   "name": "Maurice",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 100,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:29.416Z"
+   "fetchedAt": "2026-12-30T13:01:04.447Z"
   },
   "SC": {
    "code": "SC",
    "name": "Seychelles",
    "language": "fr",
    "classifier": "lexicon_v1",
-   "items_scanned": 79,
+   "items_scanned": 78,
    "items_scored": 0,
    "items_before_dedup": 0,
    "items_skipped_foreign_actor": 0,
@@ -1501,7 +1348,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:31.011Z"
+   "fetchedAt": "2026-12-30T13:01:07.587Z"
   },
   "SZ": {
    "code": "SZ",
@@ -1552,7 +1399,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:32.683Z"
+   "fetchedAt": "2026-12-30T13:01:09.288Z"
   },
   "LS": {
    "code": "LS",
@@ -1569,7 +1416,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:34.345Z"
+   "fetchedAt": "2026-12-30T13:01:11.013Z"
   },
   "KM": {
    "code": "KM",
@@ -1586,7 +1433,7 @@
    "legalAdj": 0,
    "corroborated": false,
    "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:35.946Z"
+   "fetchedAt": "2026-12-30T13:01:12.667Z"
   },
   "MA": {
    "code": "MA",
@@ -1596,13 +1443,24 @@
    "items_scanned": 100,
    "items_scored": 6,
    "items_before_dedup": 6,
-   "items_skipped_foreign_actor": 5,
+   "items_skipped_foreign_actor": 4,
    "positives": 1,
    "negatives": 5,
-   "net_signal": -1.53,
+   "net_signal": -2.49,
    "legalAdj": -1,
    "corroborated": true,
    "evidence": [
+    {
+     "title": "Liberté de la presse | Maroc : Le SNPM dénonce un projet de loi qui menace le pluralisme et l’indépendance des journalistes - Article19.ma",
+     "source": "Article19.ma",
+     "date": "2026-12-30",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lblRiSW1mNV80bGhnTllrVjNYcUJBTThCcjV5RzBTQUg0WWluN2otN2toQnJJb0EwWHRIZ1ZIYWtIbzVlRDlCRndCcGxIYlpIOHlpVEdoaw?oc=5",
+     "polarity": "negative",
+     "weight": -1.5,
+     "matched": [
+      "!liberté de la presse"
+     ]
+    },
     {
      "title": "Maroc : La Chambre des représentants adopte le projet de loi de finances 2027 - Yabiladi.com",
      "source": "Yabiladi.com",
@@ -1621,17 +1479,6 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWEREc0RGcnllMGJqM2JoNUpEUlI5UGtVeVotU3ZldVNtNWtOdDRBekNaTjBwVUl2ZlBxZHBrWERCTjFwOFRPbzdpOUtDdGFyblF1anVNZjBnT3h0ckhtRm9XZDdFZ25MR3FpVk9DRHVFNnpiU3p1NEQ2RTZYS1hDVW1vS0tvdDJ2LWtFS3hDeDU1bFg5aTR6WlRGLVZiaEVmMVRCOWVaR0FBQ2U3YV9iTS1xaHBqY053OEZyenIyZ1NzQklwV0FHckJ3?oc=5",
      "polarity": "negative",
      "weight": -0.84,
-     "matched": [
-      "-retrait"
-     ]
-    },
-    {
-     "title": "Retraite : le Conseil de gouvernement adopte un projet de loi relatif aux pensions civiles - Maroc.ma",
-     "source": "Maroc.ma",
-     "date": "2026-12-03",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdDdOcllPbDVlbW9Ddk5LLWlzd1YzNTFyMkd5bUF0VElhRDk5eHQwNWJyVC1oV05kMDZRR0hPY2hhakdObU1HeTdfRXRHMzhIcmdkblBWcHBVWUZHM0tsbDNZSjNIeGpCOGNNU2ZiNFNFN09RWUdPYkFMdGJpd3RLTzhSY0ZDLTc3LW43RUg3NkZ6anJLRVJaU2tPeHQ3TTUwSUUtUkd5ejM2NGxodjk0QV82X2dDR19iZmxN?oc=5",
-     "polarity": "negative",
-     "weight": -0.54,
      "matched": [
       "-retrait"
      ]
@@ -1670,7 +1517,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:37.660Z"
+   "fetchedAt": "2026-12-30T13:01:14.293Z"
   },
   "TN": {
    "code": "TN",
@@ -1678,57 +1525,25 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 7,
-   "items_before_dedup": 7,
-   "items_skipped_foreign_actor": 2,
-   "positives": 4,
+   "items_scored": 4,
+   "items_before_dedup": 5,
+   "items_skipped_foreign_actor": 1,
+   "positives": 1,
    "negatives": 3,
-   "net_signal": 3.36,
-   "legalAdj": 1,
+   "net_signal": -0.44,
+   "legalAdj": 0,
    "corroborated": true,
    "evidence": [
     {
-     "title": "Russie : Poutine signe un décret prévoyant la conscription de 286 000 personnes en 2027 - Tunisie Numérique",
+     "title": "Tunisie : le Parlement adopte définitivement le projet de loi de finances 2027 - Tunisie Numérique",
      "source": "Tunisie Numérique",
-     "date": "2026-12-25",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZFJlUzRBR0hpN3d5VEtFZHN0Zk9Eakk4ZnVYRlJwdmdTUXBFOV94R0FSYW1PQWJDRjBCVHFPNUVfS01HTUEzeC1nUjE0SFZseTVFelFsYlJGbEJrWmRwSlNZTUhGX3FiWTFVdWN0d3Boc2hvVWJtWk1NWmtjVWI4Rmp2dXJFSE9jcU5jbUI1LXFpN2M3UC1wVWFuVEstVGxIVVZuS1R4RzdvejlHZ0xPR3hMVk1ES3pJVU9Z?oc=5",
+     "date": "2026-12-04",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHdBZjNULUpZemNVVm55VzVjU2V0U0ZHcGFfd2h3bk1LVW52Ql9VcnVWYTdfTHgyMFJNTC03ZE5CNFhjU2xBMW1TN0R6cGtoYXgteWlpQXNVdUxBUW0yM2I5dGlYbVU4dFJZTnAwQ2tqeXpCelJSWWprTnZsRUdqMjd6RGkwcHVDeTRIYlBlQ3Vqb1VKTnVEaHJIRk5kWFRZT0xQWHBHZF9rYTdVTlkw?oc=5",
      "polarity": "positive",
-     "weight": 1.5,
+     "weight": 0.9,
      "matched": [
+      "+loi de finances",
       "+numérique"
-     ]
-    },
-    {
-     "title": "Tunisie : la loi de finances 2027 entre en vigueur le 1er janvier - Tunisie Numerique",
-     "source": "Tunisie Numerique",
-     "date": "2026-12-11",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbnFKNWpRLURuQ2c2bmhlcEFkXzV3U1M2TDdGVGJpa2piUWF4Rk44TEFHSjQ1M3Y2bGRPWC1BTWlEcllramJDZFBKaWp4eDVXdGt0NFNJS0F1dnlmVXVIVzN0Q0hzemlyOC1HUmg0el9MNk9EVER1aXlJS09sVm1vSzFCWnc0dGNRaFdvbXcxSGRkQkUxQW1uM1lxRXNEQQ?oc=5",
-     "polarity": "positive",
-     "weight": 1.4,
-     "matched": [
-      "+loi de finances"
-     ]
-    },
-    {
-     "title": "Tunisie : le Parlement ouvre ce mardi le vote sur le projet de loi de finances 2027 - Tunisie Numerique",
-     "source": "Tunisie Numerique",
-     "date": "2026-12-01",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlNpdC0wWldRSkRqSy1FRGtjc3pYZ3dJSkloakxMaUR6dU1vM1R3NHpCZDI2MmlfVllfdWcyVUp6RFFLMHVFUVk1cm5ia296QWFMZGo0N1hIUzYtOXlldmxZNUJIQUpObUk4dENtMTVJdHI1a3FVMTlWdHBaaXhsT3NqOHA4eG42bnZYSG5LZkhySF92NF8wVVhoNllBektDWkxvejRqNGRra0FOTEJ6a25vRGgxUQ?oc=5",
-     "polarity": "positive",
-     "weight": 0.9,
-     "matched": [
-      "+loi de finances"
-     ]
-    },
-    {
-     "title": "Tunisie : loi de finances 2027, vote, délais et procédure en cas de désaccord (Rapport) - Tunisie Numerique",
-     "source": "Tunisie Numerique",
-     "date": "2026-11-27",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2o0bDVIdUVDazA3RWo2Z3R5a1Q3V3Nmak90dW9GOHlMcEgxODRWdWF5UjhCSTN0S0lSY0lXZ094QURILVN1cng3c0JpTndyZlFTOFN2YmNVU3NuWGtRUTE3YVNOUTNRWnJ0UEFoVC1zZG5sRTVoZjVqaUZVYVFRbGlrcHQ1MGx1eHhSeW5EYzVsaTc5MGdTMEUtN3J2NVlqSjdWNGI0YkVtUGJZZF9sNksySWgxUQ?oc=5",
-     "polarity": "positive",
-     "weight": 0.9,
-     "matched": [
-      "+loi de finances"
      ]
     },
     {
@@ -1765,24 +1580,7 @@
      ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:39.308Z"
-  },
-  "EG": {
-   "code": "EG",
-   "name": "Egypte",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 26,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:40.796Z"
+   "fetchedAt": "2026-12-30T13:01:16.028Z"
   },
   "DZ": {
    "code": "DZ",
@@ -1790,12 +1588,12 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 6,
+   "items_scored": 5,
    "items_before_dedup": 9,
    "items_skipped_foreign_actor": 0,
    "positives": 3,
-   "negatives": 3,
-   "net_signal": 2.42,
+   "negatives": 2,
+   "net_signal": 3.22,
    "legalAdj": 1,
    "corroborated": true,
    "evidence": [
@@ -1811,12 +1609,12 @@
      ]
     },
     {
-     "title": "Essence plus chère en Algérie ? Ce que permet vraiment la loi de finances 2027 votée par les députés - Algerie360",
-     "source": "Algerie360",
-     "date": "2026-11-18",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczh4a2UxYXRiZnRaOFltSkEyVExPQUpOZGlRaDFTYzdaamNObVU4ZklqUC1PQS1FQThDVlZOYlRMRHc3WDVmN3pXUk5JQWcyenMtaEliMTltT1Y3ZUJObXRNeXZRQXh3akNSeU9TbmNUNzB6N3M1cVVlVzhfY1BYMkpYQTJvTk1C?oc=5",
+     "title": "Le président Tebboune signe la Loi de finances 2027 - Algerie Eco",
+     "source": "Algerie Eco",
+     "date": "2026-12-20",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaUJCLWJnNTBoejdIblJ0RFdUTG5KQlFfOGd0akZNYUxUNXZhTGcybkZRREVmUXB6eVNwajRPOWRmYW4wbDVCenNZMVg0cWpSemlYeHd6VVNlWmI0N00wR3A5NXRPNC1WTWhubGw5QTBkQW43dm1IUlNpa1ZJbmRaeGFMemc3S2Nta196UVo5N0s?oc=5",
      "polarity": "positive",
-     "weight": 0.9,
+     "weight": 1.4,
      "matched": [
       "+loi de finances"
      ]
@@ -1853,37 +1651,9 @@
      "matched": [
       "-hausse des taxes"
      ]
-    },
-    {
-     "title": "Partir à la retraite avant 60 ans en Algérie en 2026 : les seuls cas encore possibles - Algerie360",
-     "source": "Algerie360",
-     "date": "2026-10-28",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxakJTaVdkeWpiNlRtRVlyVG1XSFRDRmlpNzJlUHIwVGR0clFlb2ZqTFVyTGstb2cxSHk1Z2RRd1loNkhjY0VVbXNsaDRuX0IyNEdER2kwMnN4akFJM0tBYzFwTzQtbnk2aFRzaW5OV1c4S1hTMS1iMHpPZw?oc=5",
-     "polarity": "negative",
-     "weight": -0.3,
-     "matched": [
-      "-retrait"
-     ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:42.385Z"
-  },
-  "LY": {
-   "code": "LY",
-   "name": "Libye",
-   "language": "en",
-   "classifier": "lexicon_v1",
-   "items_scanned": 7,
-   "items_scored": 0,
-   "items_before_dedup": 0,
-   "items_skipped_foreign_actor": 0,
-   "positives": 0,
-   "negatives": 0,
-   "net_signal": 0,
-   "legalAdj": 0,
-   "corroborated": false,
-   "evidence": [],
-   "fetchedAt": "2026-12-29T13:49:43.873Z"
+   "fetchedAt": "2026-12-30T13:01:19.327Z"
   },
   "CI": {
    "code": "CI",
@@ -1891,12 +1661,12 @@
    "language": "fr",
    "classifier": "lexicon_v1",
    "items_scanned": 100,
-   "items_scored": 8,
-   "items_before_dedup": 11,
+   "items_scored": 9,
+   "items_before_dedup": 12,
    "items_skipped_foreign_actor": 0,
    "positives": 3,
-   "negatives": 5,
-   "net_signal": -4.06,
+   "negatives": 6,
+   "net_signal": -5.26,
    "legalAdj": -2,
    "corroborated": true,
    "evidence": [
@@ -1912,8 +1682,8 @@
      ]
     },
     {
-     "title": "🇨🇮 Côte d’Ivoire : le gouvernement rappelle que l’homosexualité n’est pas criminalisée - Brut",
-     "source": "Brut",
+     "title": "🇨🇮 Côte d’Ivoire : le gouvernement rappelle que l’homosexualité n’est pas criminalisée - Brut.",
+     "source": "Brut.",
      "date": "2026-12-17",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMkVEd3hfYWZCd0tYNDlqNDlTTk0weUZjanBhSmRuNnJzemJQc0w0cl9oVkJPTnFSdFBhdHBSbTRwYmZFT2Z0cUp6TDFyLTR2VHVSNUpIOGxtMHB6RHNCYW0yWFN5d2hBbnQxekFpaDdRN1ZwNmxYOXNJNmhBc0MzdDlQOVJhbEN1SHQwbi03VFAxNnVNZjh5NUFaTmhmdzNVUWlWSFV0NmR1bXdUVHkzMEpreERIb2dEVjRCQWZGZXNkN2M2S1JGbEdtM29xT09fLWpYWGRhb3d3OGRFam9hVVpR?oc=5",
      "polarity": "negative",
@@ -1931,6 +1701,17 @@
      "weight": -1.26,
      "matched": [
       "!homosexualité"
+     ]
+    },
+    {
+     "title": "Titrologue du mardi 29 décembre 2026/ PDCI-RDA, l’ordonnance de suspension signifiée à la Maison du parti . - Abidjan.net News",
+     "source": "Abidjan.net News",
+     "date": "2026-12-29",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ1F4QjBVcGhKUXFael8tbUNac0JPWmtmZUZUcGVxWE1scFlHbVdVaWxDWElmOWdxUmJnakJHbDd1dUZFREdjdllEWGN2SlZYN0RJd3ZQTl9rTTh6eHgxZDJVSndtZ1d5N3lHdkNNN1dWZVdTUHN5YkJIVkVxVWVEWmVwWUh1MnEyRFNVbnFaM2tRSnRqZjVhQ2FoNE04dTNzeERiMHBiSmdYYUJydEFhcWZ6MnlKV3gtTE1HLUhYVGhONHk3WklRSlAzNVIydndNU0l4eVFwOA?oc=5",
+     "polarity": "negative",
+     "weight": -1.2,
+     "matched": [
+      "-suspension"
      ]
     },
     {
@@ -1977,20 +1758,9 @@
      "matched": [
       "+budget"
      ]
-    },
-    {
-     "title": "Transition numérique en Côte d’Ivoire : le gouvernement adopte un décret clé pour encadrer la libération des fréquences de la 5G - AIP - Agence Ivoirienne de Presse - AIP - Agence Ivoirienne de Presse",
-     "source": "AIP - Agence Ivoirienne de Presse",
-     "date": "2026-10-14",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRE8zY1hEd2pWYWNRZEFISWE5SnFpVjRWRVMzd2ZVak9ZWi1Xak9reGk2OFNsY1hqSVRjemZkeXFsS3Q4dmRNRmllcE1ucDVYYTBoMFVYWVZsbWNxTWdVZW1XUnB6QnJXVV9BNDJhSlZxcHdzaXpRNlgzYk9MTS1hY29SOEF6Nm02bGU1d2xuallVMlhfMXNFR0FscmV0b1JleVUyS3RGZGV1ZUNCQlowVmQ5X0k3TTc2SGdRS0ZnUjdFS29raUlYUFRUMjBQd1JlR1hNT2RGa3RsOVpZam5JTDBaUQ?oc=5",
-     "polarity": "positive",
-     "weight": 0.38,
-     "matched": [
-      "+numérique"
-     ]
     }
    ],
-   "fetchedAt": "2026-12-29T13:49:45.481Z"
+   "fetchedAt": "2026-12-30T13:01:22.690Z"
   }
  }
 }
